@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-31T04:28:03Z",
+  "agents": {
+    "scout": "relaxing",
+    "dot": "relaxing",
+    "max": "relaxing",
+    "pixel": "relaxing",
+    "crash": "waiting",
+    "stitch": "waiting",
+    "skip": "waiting",
+    "radar": "not-started"
+  }
+}
